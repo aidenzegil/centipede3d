@@ -1,0 +1,12 @@
+# OS / editor cruft
+.DS_Store
+*.swp
+*~
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Dependencies (none currently — Three.js is loaded via CDN import map)
+node_modules/
